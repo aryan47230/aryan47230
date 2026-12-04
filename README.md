@@ -54,7 +54,7 @@ Motion-controlled bowling on the RealDigital **Urbana board (Xilinx Spartan-7)**
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Courses-5-E84A27?style=for-the-badge"/> <img src="https://img.shields.io/badge/Labs%20%2B%20MPs-54-13294B?style=for-the-badge"/> <img src="https://img.shields.io/badge/Coursework%20commits-109-2EA043?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Courses-5-E84A27?style=for-the-badge"/> <img src="https://img.shields.io/badge/Labs%20%2B%20MPs-54-13294B?style=for-the-badge"/> <img src="https://img.shields.io/badge/Coursework%20commits-134-2EA043?style=for-the-badge"/> <img src="https://img.shields.io/badge/Lecture%20notebooks-24-EE4C2C?style=for-the-badge"/>
 
 </div>
 
@@ -73,6 +73,10 @@ Final project: **Strike-Urbana**, Wii-style motion bowling on a Spartan-7 FPGA (
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 
+
+<img src="https://img.shields.io/badge/20%20lessons-13294B?style=flat-square"/>
+<img src="https://img.shields.io/badge/24%20notebooks-EE4C2C?style=flat-square"/>
+
 Machine learning with PyTorch: matrix calculus, gradient descent, backpropagation, linear and logistic regression, MLPs, CNNs, RNNs, tokenization, attention and Transformers.
 
 📓 [Course notebook study set](https://github.com/aryan47230/ECE364-Programming-Methods-for-ML): AI-assisted refactors of the course notebooks, with the instructor material credited.
@@ -82,7 +86,7 @@ Machine learning with PyTorch: matrix calculus, gradient descent, backpropagatio
 <summary><img src="https://img.shields.io/badge/ECE%20220-Computer%20Systems%20%26%20Programming-0E7490?style=for-the-badge"/> &nbsp;<b>Fall 2026</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/C-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/LC--3%20Assembly-555?style=flat-square"/> <img src="https://img.shields.io/badge/11%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/11%20MPs-E84A27?style=flat-square"/> <img src="https://img.shields.io/badge/20%20commits-2EA043?style=flat-square"/>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/LC--3%20Assembly-555?style=flat-square"/> <img src="https://img.shields.io/badge/11%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/11%20MPs-E84A27?style=flat-square"/> <img src="https://img.shields.io/badge/22%20commits-2EA043?style=flat-square"/>
 
 Systems programming in C and LC-3 assembly: pointers, memory, data structures, recursion and unit testing.
 
@@ -93,7 +97,7 @@ Systems programming in C and LC-3 assembly: pointers, memory, data structures, r
 <summary><img src="https://img.shields.io/badge/CS%20225-Data%20Structures-7C3AED?style=for-the-badge"/> &nbsp;<b>Spring 2026</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square"/> <img src="https://img.shields.io/badge/13%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/6%20MPs-E84A27?style=flat-square"/> <img src="https://img.shields.io/badge/63%20commits-2EA043?style=flat-square"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square"/> <img src="https://img.shields.io/badge/13%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/6%20MPs-E84A27?style=flat-square"/> <img src="https://img.shields.io/badge/64%20commits-2EA043?style=flat-square"/>
 
 Lists, trees (BST, AVL, B-tree), heaps, hashing, graphs and Huffman coding; MPs included mosaics, mazes, traversals and puzzles.
 
@@ -104,7 +108,7 @@ Lists, trees (BST, AVL, B-tree), heaps, hashing, graphs and Huffman coding; MPs 
 <summary><img src="https://img.shields.io/badge/ECE%20120-Intro%20to%20Computing-CA8A04?style=for-the-badge"/> &nbsp;<b>Spring 2025</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=flat-square"/> <img src="https://img.shields.io/badge/Verilog-555?style=flat-square"/> <img src="https://img.shields.io/badge/Vivado-FF6600?style=flat-square"/> <img src="https://img.shields.io/badge/13%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/26%20commits-2EA043?style=flat-square"/>
+<img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=flat-square"/> <img src="https://img.shields.io/badge/Verilog-555?style=flat-square"/> <img src="https://img.shields.io/badge/Vivado-FF6600?style=flat-square"/> <img src="https://img.shields.io/badge/13%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/27%20commits-2EA043?style=flat-square"/>
 
 Digital logic and computer organization, from gates and FSMs to the LC-3 datapath, built in Vivado.
 
@@ -115,12 +119,14 @@ Digital logic and computer organization, from gates and FSMs to the LC-3 datapat
 
 ## <img src="https://img.shields.io/badge/-GitHub%20Stats-E84A27?style=for-the-badge"/>
 
+<sub>The local summary includes private repositories and attributed coursework. External stats cards may show public activity only.</sub>
+
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryan47230&theme=tokyonight" width="100%"/>
 
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryan47230&theme=tokyonight"/>
-<img src="assets/true-stats.svg" width="100%"/>
+<img src="assets/true-stats.svg?v=20261204" alt="Current repository language sizes and authored commit counts, including private coursework" width="100%"/>
 
 <img src="https://streak-stats.demolab.com?user=aryan47230&theme=tokyonight&hide_border=true&border_radius=10"/>
 
