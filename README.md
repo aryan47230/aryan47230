@@ -51,12 +51,13 @@ Motion-controlled bowling on the RealDigital **Urbana board (Xilinx Spartan-7)**
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aryan47230&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=10"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan47230&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=10"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryan47230&theme=tokyonight" width="100%"/>
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryan47230&theme=tokyonight"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryan47230&theme=tokyonight"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aryan47230&theme=tokyonight"/>
 
 <img src="https://streak-stats.demolab.com?user=aryan47230&theme=tokyonight&hide_border=true&border_radius=10"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryan47230&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
