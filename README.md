@@ -1,0 +1,63 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:13294B,100:E84A27&height=180&section=header&text=Aryan&fontSize=48&fontColor=ffffff&desc=Computer%20Engineering%20%40%20UIUC&descAlignY=72&descSize=18" width="100%"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=E84A27&center=true&vCenter=true&width=600&lines=FPGA+%26+digital+design+(SystemVerilog);Building+Wii-style+bowling+on+a+Spartan-7;Full-stack+web+%2B+Python+projects" alt="Typing SVG" /></a>
+
+<a href="https://aryan47230.github.io"><img src="https://img.shields.io/badge/Portfolio-aryan47230.github.io-E84A27?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=aryan47230&style=for-the-badge&color=13294B&label=PROFILE+VIEWS"/>
+
+</div>
+
+---
+
+## <img src="https://img.shields.io/badge/-About%20Me-13294B?style=for-the-badge"/>
+
+- 🎓 Student at the **University of Illinois Urbana-Champaign**
+- 🔌 Into hardware: FPGAs, SystemVerilog, MicroBlaze SoCs, real-time video
+- 🌐 Also build web apps in TypeScript / JavaScript and tools in Python
+- 🤝 Team projects across CS 124, CS 196 and more
+
+## <img src="https://img.shields.io/badge/-Tech%20Stack-E84A27?style=for-the-badge"/>
+
+**Hardware**
+<br/>
+<img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=flat-square&logo=v&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vivado-FF6600?style=flat-square&logo=xilinx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spartan--7%20FPGA-B91C1C?style=flat-square&logo=amd&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
+
+**Software**
+<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+
+## <img src="https://img.shields.io/badge/-Featured%20Project-13294B?style=for-the-badge"/>
+
+### 🎳 Strike-Urbana — Wii-style bowling on an FPGA
+Motion-controlled bowling on the RealDigital **Urbana board (Xilinx Spartan-7)**, built for ECE 385.
+- Wii Nunchuk swing detection → ball speed, spin and hook
+- Fixed-point physics engine, bit-exact against a golden model
+- Pseudo-3D **racing-the-beam** renderer over HDMI (no framebuffer), with a dynamic camera, replays and lane-oil patterns
+- Ten-frame scoring, CPU opponents, HUD and audio
+
+<img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=flat-square"/> <img src="https://img.shields.io/badge/HDMI-555?style=flat-square"/> <img src="https://img.shields.io/badge/MicroBlaze-555?style=flat-square"/> <img src="https://img.shields.io/badge/timing%20closed-WNS%20%2B1.2ns-2EA043?style=flat-square"/>
+
+## <img src="https://img.shields.io/badge/-GitHub%20Stats-E84A27?style=for-the-badge"/>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aryan47230&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=10"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan47230&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=10"/>
+
+<img src="https://streak-stats.demolab.com?user=aryan47230&theme=tokyonight&hide_border=true&border_radius=10"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryan47230&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E84A27,100:13294B&height=100&section=footer" width="100%"/>
