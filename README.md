@@ -26,9 +26,11 @@
 <img src="https://img.shields.io/badge/Vivado-FF6600?style=flat-square&logo=xilinx&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spartan--7%20FPGA-B91C1C?style=flat-square&logo=amd&logoColor=white"/>
 <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/LC--3%20Assembly-6E4C13?style=flat-square"/>
 
 **Software**
 <br/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
@@ -71,6 +73,8 @@ Final project: **Strike-Urbana**, Wii-style motion bowling on a Spartan-7 FPGA (
 <img src="https://img.shields.io/badge/C-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/LC--3%20Assembly-555?style=flat-square"/> <img src="https://img.shields.io/badge/11%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/11%20MPs-E84A27?style=flat-square"/> <img src="https://img.shields.io/badge/20%20commits-2EA043?style=flat-square"/>
 
 Systems programming in C and LC-3 assembly: pointers, memory, data structures, recursion and unit testing.
+
+🔒 Code and a recruiter summary are in a private repo, available on request.
 </details>
 
 <details>
@@ -80,6 +84,8 @@ Systems programming in C and LC-3 assembly: pointers, memory, data structures, r
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square"/> <img src="https://img.shields.io/badge/13%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/6%20MPs-E84A27?style=flat-square"/> <img src="https://img.shields.io/badge/63%20commits-2EA043?style=flat-square"/>
 
 Lists, trees (BST, AVL, B-tree), heaps, hashing, graphs and Huffman coding; MPs included mosaics, mazes, traversals and puzzles.
+
+🔒 Code and a recruiter summary are in a private repo, available on request.
 </details>
 
 <details>
@@ -89,9 +95,11 @@ Lists, trees (BST, AVL, B-tree), heaps, hashing, graphs and Huffman coding; MPs 
 <img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=flat-square"/> <img src="https://img.shields.io/badge/Verilog-555?style=flat-square"/> <img src="https://img.shields.io/badge/Vivado-FF6600?style=flat-square"/> <img src="https://img.shields.io/badge/13%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/26%20commits-2EA043?style=flat-square"/>
 
 Digital logic and computer organization, from gates and FSMs to the LC-3 datapath, built in Vivado.
+
+🔒 Code and a recruiter summary are in a private repo, available on request.
 </details>
 
-<sub>Course code is kept private under Illinois academic integrity policy.</sub>
+<sub>🔒 Coursework repos are private under Illinois academic integrity policy. Recruiters: message me with your GitHub username for read access.</sub>
 
 ## <img src="https://img.shields.io/badge/-GitHub%20Stats-E84A27?style=for-the-badge"/>
 
@@ -100,8 +108,7 @@ Digital logic and computer organization, from gates and FSMs to the LC-3 datapat
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryan47230&theme=tokyonight" width="100%"/>
 
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryan47230&theme=tokyonight"/>
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryan47230&theme=tokyonight"/>
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aryan47230&theme=tokyonight"/>
+<img src="assets/true-stats.svg" width="100%"/>
 
 <img src="https://streak-stats.demolab.com?user=aryan47230&theme=tokyonight&hide_border=true&border_radius=10"/>
 

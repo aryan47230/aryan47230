@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="276" viewBox="0 0 700 276">
+<style>text{font-family:Segoe UI,Ubuntu,Helvetica,Arial,sans-serif;fill:#a9b1d6}.t{fill:#E84A27;font-size:18px;font-weight:700}.s{font-size:12px}.b{fill:#c0caf5;font-weight:700;font-size:13px}</style>
+<rect width="700" height="276" rx="10" fill="#1a1b27"/>
+<text x="25" y="35" class="t">Languages I've written (incl. private Illinois coursework)</text>
+<text x="25" y="56" class="s">57,862 lines added across 18 repos · 147 commits authored · from my own commits only</text>
+<rect x="25.0" y="70" width="278.7" height="10" fill="#f34b7d"/>
+<rect x="303.7" y="70" width="90.8" height="10" fill="#555555"/>
+<rect x="394.6" y="70" width="78.3" height="10" fill="#e34c26"/>
+<rect x="472.8" y="70" width="44.9" height="10" fill="#3572A5"/>
+<rect x="517.8" y="70" width="37.2" height="10" fill="#DAE1C2"/>
+<rect x="554.9" y="70" width="30.9" height="10" fill="#663399"/>
+<rect x="585.8" y="70" width="28.5" height="10" fill="#f1e05a"/>
+<rect x="614.3" y="70" width="23.7" height="10" fill="#e4cc98"/>
+<rect x="638.1" y="70" width="22.3" height="10" fill="#3178c6"/>
+<rect x="660.4" y="70" width="7.5" height="10" fill="#b2b7f8"/>
+<rect x="667.9" y="70" width="7.1" height="10" fill="#6E4C13"/>
+<circle cx="31" cy="104" r="6" fill="#f34b7d"/>
+<text x="45" y="108" class="b">C++</text><text x="200" y="108" class="s">42.9%  ·  24,813 lines</text>
+<circle cx="371" cy="104" r="6" fill="#555555"/>
+<text x="385" y="108" class="b">C</text><text x="540" y="108" class="s">14.0%  ·  8,085 lines</text>
+<circle cx="31" cy="130" r="6" fill="#e34c26"/>
+<text x="45" y="134" class="b">HTML</text><text x="200" y="134" class="s">12.0%  ·  6,967 lines</text>
+<circle cx="371" cy="130" r="6" fill="#3572A5"/>
+<text x="385" y="134" class="b">Python</text><text x="540" y="134" class="s">6.9%  ·  4,001 lines</text>
+<circle cx="31" cy="156" r="6" fill="#DAE1C2"/>
+<text x="45" y="160" class="b">SystemVerilog</text><text x="200" y="160" class="s">5.7%  ·  3,309 lines</text>
+<circle cx="371" cy="156" r="6" fill="#663399"/>
+<text x="385" y="160" class="b">CSS</text><text x="540" y="160" class="s">4.7%  ·  2,747 lines</text>
+<circle cx="31" cy="182" r="6" fill="#f1e05a"/>
+<text x="45" y="186" class="b">JavaScript</text><text x="200" y="186" class="s">4.4%  ·  2,540 lines</text>
+<circle cx="371" cy="182" r="6" fill="#e4cc98"/>
+<text x="385" y="186" class="b">Tcl</text><text x="540" y="186" class="s">3.7%  ·  2,114 lines</text>
+<circle cx="31" cy="208" r="6" fill="#3178c6"/>
+<text x="45" y="212" class="b">TypeScript</text><text x="200" y="212" class="s">3.4%  ·  1,982 lines</text>
+<circle cx="371" cy="208" r="6" fill="#b2b7f8"/>
+<text x="385" y="212" class="b">Verilog</text><text x="540" y="212" class="s">1.2%  ·  672 lines</text>
+<circle cx="31" cy="234" r="6" fill="#6E4C13"/>
+<text x="45" y="238" class="b">LC-3 Assembly</text><text x="200" y="238" class="s">1.1%  ·  632 lines</text>
+</svg>
