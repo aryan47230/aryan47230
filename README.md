@@ -32,6 +32,7 @@
 <br/>
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
@@ -53,7 +54,7 @@ Motion-controlled bowling on the RealDigital **Urbana board (Xilinx Spartan-7)**
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Courses-4-E84A27?style=for-the-badge"/> <img src="https://img.shields.io/badge/Labs%20%2B%20MPs-54-13294B?style=for-the-badge"/> <img src="https://img.shields.io/badge/Coursework%20commits-109-2EA043?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Courses-5-E84A27?style=for-the-badge"/> <img src="https://img.shields.io/badge/Labs%20%2B%20MPs-54-13294B?style=for-the-badge"/> <img src="https://img.shields.io/badge/Coursework%20commits-109-2EA043?style=for-the-badge"/>
 
 </div>
 
@@ -64,6 +65,17 @@ Motion-controlled bowling on the RealDigital **Urbana board (Xilinx Spartan-7)**
 <img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=flat-square"/> <img src="https://img.shields.io/badge/C-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/Vivado-FF6600?style=flat-square"/>
 
 Final project: **Strike-Urbana**, Wii-style motion bowling on a Spartan-7 FPGA (see Featured Project).
+</details>
+
+<details>
+<summary><img src="https://img.shields.io/badge/ECE%20364-Programming%20Methods%20for%20ML-EE4C2C?style=for-the-badge"/> &nbsp;<b>Fall 2026</b></summary>
+<br/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+
+Machine learning with PyTorch: matrix calculus, gradient descent, backpropagation, linear and logistic regression, MLPs, CNNs, RNNs, tokenization, attention and Transformers.
+
+📓 [Course notebook study set](https://github.com/aryan47230/ECE364-Programming-Methods-for-ML): AI-assisted refactors of the course notebooks, with the instructor material credited.
 </details>
 
 <details>
