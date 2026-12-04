@@ -47,6 +47,52 @@ Motion-controlled bowling on the RealDigital **Urbana board (Xilinx Spartan-7)**
 
 <img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=flat-square"/> <img src="https://img.shields.io/badge/HDMI-555?style=flat-square"/> <img src="https://img.shields.io/badge/MicroBlaze-555?style=flat-square"/> <img src="https://img.shields.io/badge/timing%20closed-WNS%20%2B1.2ns-2EA043?style=flat-square"/>
 
+## <img src="https://img.shields.io/badge/-Illinois%20Coursework-13294B?style=for-the-badge"/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Courses-4-E84A27?style=for-the-badge"/> <img src="https://img.shields.io/badge/Labs%20%2B%20MPs-54-13294B?style=for-the-badge"/> <img src="https://img.shields.io/badge/Coursework%20commits-109-2EA043?style=for-the-badge"/>
+
+</div>
+
+<details open>
+<summary><img src="https://img.shields.io/badge/ECE%20385-Digital%20Systems%20Laboratory-B91C1C?style=for-the-badge"/> &nbsp;<b>Fall 2026</b></summary>
+<br/>
+
+<img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=flat-square"/> <img src="https://img.shields.io/badge/C-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/Vivado-FF6600?style=flat-square"/>
+
+Final project: **Strike-Urbana**, Wii-style motion bowling on a Spartan-7 FPGA (see Featured Project).
+</details>
+
+<details>
+<summary><img src="https://img.shields.io/badge/ECE%20220-Computer%20Systems%20%26%20Programming-0E7490?style=for-the-badge"/> &nbsp;<b>Fall 2026</b></summary>
+<br/>
+
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/LC--3%20Assembly-555?style=flat-square"/> <img src="https://img.shields.io/badge/11%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/11%20MPs-E84A27?style=flat-square"/> <img src="https://img.shields.io/badge/20%20commits-2EA043?style=flat-square"/>
+
+Systems programming in C and LC-3 assembly: pointers, memory, data structures, recursion and unit testing.
+</details>
+
+<details>
+<summary><img src="https://img.shields.io/badge/CS%20225-Data%20Structures-7C3AED?style=for-the-badge"/> &nbsp;<b>Spring 2026</b></summary>
+<br/>
+
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square"/> <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square"/> <img src="https://img.shields.io/badge/13%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/6%20MPs-E84A27?style=flat-square"/> <img src="https://img.shields.io/badge/63%20commits-2EA043?style=flat-square"/>
+
+Lists, trees (BST, AVL, B-tree), heaps, hashing, graphs and Huffman coding; MPs included mosaics, mazes, traversals and puzzles.
+</details>
+
+<details>
+<summary><img src="https://img.shields.io/badge/ECE%20120-Intro%20to%20Computing-CA8A04?style=for-the-badge"/> &nbsp;<b>Spring 2025</b></summary>
+<br/>
+
+<img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=flat-square"/> <img src="https://img.shields.io/badge/Verilog-555?style=flat-square"/> <img src="https://img.shields.io/badge/Vivado-FF6600?style=flat-square"/> <img src="https://img.shields.io/badge/13%20labs-13294B?style=flat-square"/> <img src="https://img.shields.io/badge/26%20commits-2EA043?style=flat-square"/>
+
+Digital logic and computer organization, from gates and FSMs to the LC-3 datapath, built in Vivado.
+</details>
+
+<sub>Course code is kept private under Illinois academic integrity policy.</sub>
+
 ## <img src="https://img.shields.io/badge/-GitHub%20Stats-E84A27?style=for-the-badge"/>
 
 <div align="center">
