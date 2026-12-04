@@ -119,16 +119,13 @@ Digital logic and computer organization, from gates and FSMs to the LC-3 datapat
 
 ## <img src="https://img.shields.io/badge/-GitHub%20Stats-E84A27?style=for-the-badge"/>
 
-<sub>The local summary includes private repositories and attributed coursework. External stats cards may show public activity only.</sub>
-
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryan47230&theme=tokyonight" width="100%"/>
+<img src="assets/metrics-overview.svg" alt="GitHub overview and contribution calendar, including private repositories" width="100%"/>
+<img src="assets/metrics-languages.svg" alt="Most-used languages, including private repositories" width="100%"/>
+<img src="assets/metrics-habits.svg" alt="Coding habits" width="100%"/>
 
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryan47230&theme=tokyonight"/>
-<img src="assets/true-stats.svg?v=20261204" alt="Current repository language sizes and authored commit counts, including private coursework" width="100%"/>
-
-<img src="https://streak-stats.demolab.com?user=aryan47230&theme=tokyonight&hide_border=true&border_radius=10"/>
+<sub>Regenerated daily by a GitHub Action, including private repositories.</sub>
 
 </div>
 
