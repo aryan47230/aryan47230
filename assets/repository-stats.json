@@ -6,7 +6,6 @@
   "language_bytes": {
     "C++": 6689302,
     "Jupyter Notebook": 5996680,
-    "Roff": 3716714,
     "HTML": 700936,
     "C": 620029,
     "JavaScript": 494804,
@@ -47,7 +46,6 @@
     "Assembly": "#6E4C13",
     "Awk": "#c30e9b",
     "Makefile": "#427819",
-    "Roff": "#ecdebe",
     "CMake": "#DA3434",
     "VHDL": "#adb2cb",
     "Stata": "#1a5f91",
@@ -55,5 +53,8 @@
     "Pascal": "#E3F171",
     "Jupyter Notebook": "#DA5B0B"
   },
-  "method": "Owned, non-fork repositories; authored commits on default branches; language byte sizes from GitHub Linguist. Adapted material is included, not claimed as original authorship."
+  "method": "Owned, non-fork repositories; authored commits on default branches; language byte sizes from GitHub Linguist. Adapted material is included, not claimed as original authorship. Roff documentation is excluded from the displayed language shares.",
+  "excluded_languages": [
+    "Roff"
+  ]
 }
